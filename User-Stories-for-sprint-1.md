@@ -41,7 +41,7 @@ It is going to be used for communication purpose(data transfer) between two or m
 This story is assigned to Ujjawala Yati.
 ***
 **Description:**
-**Api gateway :** It will be used to route the all the requests from the UIto the respective microservices.
-**Config Server :** It will be used to externalize all the configuration propertize to Git repository, so that any change in the properties can be directly reflected to the microservices without redeploying it.
-**Eureka Server :** It is service registry and discovery server i.e address book of micro services, where all the micro services register themselves and also discover other registered micro services.
+* **Api gateway :** It will be used to route the all the requests from the UIto the respective microservices.
+* **Config Server :** It will be used to externalize all the configuration propertize to Git repository, so that any change in the properties can be directly reflected to the microservices without redeploying it.
+* **Eureka Server :** It is service registry and discovery server i.e address book of micro services, where all the micro services register themselves and also discover other registered micro services.
 
