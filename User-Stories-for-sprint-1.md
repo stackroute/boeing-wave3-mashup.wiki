@@ -48,7 +48,7 @@ This story is assigned to Ujjawala Yati.
 
 
 ## User story 8
-### Docerisation
+### Docerization
 This story will be handled by Namita Arora.
 ***
 **Description:** This story will handled how the services will be run in the docker. How the image will be created for the services and when we have to up the docker and when we have to destroy the container for the service, will be handled here.
