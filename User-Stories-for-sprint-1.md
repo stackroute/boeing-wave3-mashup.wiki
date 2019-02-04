@@ -32,6 +32,7 @@ This user story is assigned to Rohit and Namita.
 ## User story 6
 ### Kafka
 This story is assigned to Kishlay Verma.
+***
 **Description:** It will handle how to implement message bus using Kafka.
 It is going to be used for communication purpose(data transfer) between two or more micro services.
 
