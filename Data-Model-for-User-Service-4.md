@@ -9,4 +9,4 @@
 * timeTaken(String)
 * noOfAttemps(Int)
 * interests(String)
-* tag (String)
+* tags (String)
