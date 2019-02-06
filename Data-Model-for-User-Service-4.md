@@ -8,5 +8,5 @@
 * tag (String)
 * timeTaken(String)
 * noOfAttemps(Int)
-* interests(String)
+* interests(List of String)
 * tags (String)
