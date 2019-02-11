@@ -1,4 +1,4 @@
-## User Service 3: Question Creator
+## User Service 3: Question Service
 
 ### Variable Name          Data Types
 * questionId                (Int)
