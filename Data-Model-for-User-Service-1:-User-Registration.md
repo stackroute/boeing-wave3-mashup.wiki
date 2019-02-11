@@ -1,4 +1,4 @@
-## User Service 1: User Profile and Registration
+## User Service 1: User Registration
 
 ### Variable Names  and               Data Type
 
