@@ -1,5 +1,5 @@
 ## User story 1
-### User Registration and user Profile
+### User Registration
 This user story is assigned to UmaMahesh.
 ***
 **Description:** In this story, the registration for the new users will be provided and the data will be stored for that user in the database and the user profile will also be maintained with the user's personal details and the activites done by the user on the website, thus profile will also have some basic crud operations (i.e. update profile, delete profile, change password etc.). MongoDB will be used for this user service.
