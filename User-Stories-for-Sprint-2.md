@@ -22,6 +22,9 @@ This story will be done by Keshav and Siddharth.
 ### Question Service
 This story will be done by Pratima.
 ***
+Request --> (QuestionTitle,QuestionDescription,inputFormat,outputFormat,difficulty,tags,testcases) Response(if success)--->Question posted successfully
+
+Response(if fail)--> Question already existed(user defind exception) or Internal server error
 **Description:**  Handling the question posting for the users and providing the whole functionality for it and providing that data to the user profile service.
 
 ## User story 5
