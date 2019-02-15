@@ -2,10 +2,14 @@
 
 ### Variable Names  and               Data Type
 
-* Name(first + last name)             (String)
+* userName                            (String)
+* firstName                           (String)
+* lastName                            (String)
 * emailId                             (String)
 * password                            (String)
 * interests                         (List of String)
+* attemptedQuestion                 (List of Strings)
+* postedQuestion                    (List of Strings)
 * age                                  (Int)
 * gender                               (String)
 * collegeName                          (String)
