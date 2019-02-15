@@ -3,7 +3,14 @@
 This story will be done by Ujjawala.
 ***
 **Description:** All crud operations for the profile and the information showing.
-
+***
+***Request:*** delete user profile response==> deleted profile.
+***
+***Response:*** deleted profile.
+***
+***Request:*** get user profile response.
+***
+***Response:*** profile detials.
 
 ## User story 2
 ### Recommandation
