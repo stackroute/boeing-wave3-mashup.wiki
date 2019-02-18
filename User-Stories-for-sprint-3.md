@@ -4,19 +4,6 @@ This story will be done by Ishu.
 ***
 **Description:** User will be able to search for any type of question.
 
-## User story 1
-### Search Service
-This story will be done by Ishu.
-***
-**Description:** User will be able to search for any type of question.
-
-
-## User story 1
-### Search Service
-This story will be done by Ishu.
-***
-**Description:** User will be able to search for any type of question.
-
 ## User story 2
 ### Score and badge service also including dockerization of frontend.
 This story will be done by Pratima.
