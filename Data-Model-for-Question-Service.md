@@ -1,5 +1,6 @@
 
-Input Fields with DataType-> 
+
+**Input Fields with DataType-> **
 QuestionName(String)
 QuestionDescription(String)
 inputFormat(String)
@@ -8,7 +9,7 @@ difficulty(String)
 tag(String)
 giturl(String)
 
-Output-->
+**Output Fields with DataType-->**
 questionId(Integer)
 questionName(String)
 questionDescription(String)
