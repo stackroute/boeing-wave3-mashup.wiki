@@ -1,6 +1,6 @@
 
 
-**Input Fields with DataType-> **
+**Input Fields with DataType->**
 QuestionName(String)
 QuestionDescription(String)
 inputFormat(String)
