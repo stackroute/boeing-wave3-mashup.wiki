@@ -1,3 +1,19 @@
 
+Input Fields with DataType-> 
+QuestionName(String)
+QuestionDescription(String)
+inputFormat(String)
+outputFormat(String)
+difficulty(String)
+tag(String)
+giturl(String)
 
-createQuestion(questionId,QuestionName,QuestionDescription,difficulty,tags(topics)) testcases(testcase0,testcase1,testcase3......)
+Output-->
+questionId(Integer)
+questionName(String)
+questionDescription(String)
+inputFormat(String)
+outputFormat(String)
+difficulty(String)
+tag(String)
+giturl(String)
