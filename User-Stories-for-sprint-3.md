@@ -8,7 +8,7 @@ This story will be done by Ishu.
 ### Score and badge service also including dockerization of frontend.
 This story will be done by Pratima.
 ***
-**Description:** This service will be able to take data from different services and update it to  user profile
+**Description:** This service will take data(userName,QuestionId,QuestionTitle,result,no of testcases passed,solution,tag,questionLevel) from submission service and show score of questions attempted by an user and badges earned by that user.
 
 ## User story 3
 ### Isolated docker environment
