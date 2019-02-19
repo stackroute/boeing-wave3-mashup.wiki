@@ -2,9 +2,9 @@
 
 **Input Fields with DataType->**
 
-QuestionName(String)
+questionName(String)
 
-QuestionDescription(String)
+questionDescription(String)
 
 inputFormat(String)
 
